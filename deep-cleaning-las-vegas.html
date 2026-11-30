@@ -364,7 +364,7 @@ footer.site .contact a{color:var(--ink);text-decoration:none;font-weight:600}
         </article>
         <article class="svc">
           <span class="tag">One-time</span>
-          <h3>Move-in / move-out</h3>
+          <h3><a href="/move-out-cleaning-las-vegas">Move-in / move-out</a></h3>
           <p>An empty-home clean so you can hand back the keys or settle into a fresh start.</p>
         </article>
       </div>
@@ -521,7 +521,7 @@ footer.site .contact a{color:var(--ink);text-decoration:none;font-weight:600}
   <footer class="site">
     <img class="logo-light" src="logo-blue.png" alt="AV Cleaning" width="103" height="40">
     <img class="logo-dark" src="logo-white.png" alt="AV Cleaning" width="103" height="40">
-    <div style="display:grid;gap:10px"><p>House cleaning in Las Vegas and Henderson, NV.<br>© <span id="yr">2026</span> AV Cleaning LV</p><nav class="legal-links area-links" aria-label="Areas we serve"><span>Areas we serve:</span><a href="/house-cleaning-summerlin">Summerlin</a><a href="/house-cleaning-henderson">Henderson</a><a href="/house-cleaning-centennial-hills">Centennial Hills</a><a href="/house-cleaning-skye-canyon">Skye Canyon</a><a href="/house-cleaning-southwest-las-vegas">Southwest Las Vegas</a></nav><nav class="legal-links area-links" aria-label="Services"><span>Services:</span><a href="/maid-service-las-vegas">Weekly &amp; biweekly cleaning</a><a href="/deep-cleaning-las-vegas">Deep cleaning</a></nav><nav class="social-links" aria-label="Follow us"><a href="https://www.instagram.com/avcleaninglv/" rel="noopener">Instagram</a><a href="https://www.facebook.com/113792913866509" rel="noopener">Facebook</a><a href="https://nextdoor.com/page/av-cleaning-las-vegas-nv/" rel="noopener">Nextdoor</a><a href="https://www.google.com/maps/place/?q=place_id:ChIJn_ghZjLPyIAR8lSsKy73MGA" rel="noopener">Google reviews</a></nav><nav class="legal-links" aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></nav></div>
+    <div style="display:grid;gap:10px"><p>House cleaning in Las Vegas and Henderson, NV.<br>© <span id="yr">2026</span> AV Cleaning LV</p><nav class="legal-links area-links" aria-label="Areas we serve"><span>Areas we serve:</span><a href="/house-cleaning-summerlin">Summerlin</a><a href="/house-cleaning-henderson">Henderson</a><a href="/house-cleaning-centennial-hills">Centennial Hills</a><a href="/house-cleaning-skye-canyon">Skye Canyon</a><a href="/house-cleaning-southwest-las-vegas">Southwest Las Vegas</a><a href="/house-cleaning-green-valley">Green Valley</a><a href="/house-cleaning-anthem">Anthem</a><a href="/house-cleaning-spring-valley">Spring Valley</a><a href="/house-cleaning-mountains-edge">Mountain's Edge</a><a href="/house-cleaning-southern-highlands">Southern Highlands</a></nav><nav class="legal-links area-links" aria-label="Services"><span>Services:</span><a href="/maid-service-las-vegas">Regular cleaning</a><a href="/deep-cleaning-las-vegas">Deep cleaning</a><a href="/move-out-cleaning-las-vegas">Move-in &amp; move-out cleaning</a></nav><nav class="social-links" aria-label="Follow us"><a href="https://www.instagram.com/avcleaninglv/" rel="noopener">Instagram</a><a href="https://www.facebook.com/113792913866509" rel="noopener">Facebook</a><a href="https://nextdoor.com/page/av-cleaning-las-vegas-nv/" rel="noopener">Nextdoor</a><a href="https://www.google.com/maps/place/?q=place_id:ChIJn_ghZjLPyIAR8lSsKy73MGA" rel="noopener">Google reviews</a></nav><nav class="legal-links" aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></nav></div>
     <div class="info"><span><b>Hours</b> Mon–Fri, 8 am – 7 pm</span><span><b>Payment</b> Zelle, Venmo, cash</span></div>
     <div class="contact">
       <a class="js-tel" href="#">(702) 210-8380</a>
@@ -597,8 +597,8 @@ showRoom("kitchen");
 document.getElementById("ba-grid").innerHTML=PHOTOS.map((p,i)=>`
   <figure style="margin:0"${i>=4?" hidden":""}>
     <div class="pair">
-      <button class="shot" type="button" data-i="${i}" data-s="before" aria-label="${p.caption}, before. Open larger"><img src="${p.before}" alt="${p.caption} before cleaning" loading="lazy"><span class="lbl">Before</span></button>
-      <button class="shot" type="button" data-i="${i}" data-s="after" aria-label="${p.caption}, after. Open larger"><img src="${p.after}" alt="${p.caption} after cleaning" loading="lazy"><span class="lbl after">After</span></button>
+      <button class="shot" type="button" data-i="${i}" data-s="before" aria-label="${p.caption}, before. Open larger"><img src="${p.before.replace('full/','thumb/')}" alt="${p.caption} before cleaning" loading="lazy"><span class="lbl">Before</span></button>
+      <button class="shot" type="button" data-i="${i}" data-s="after" aria-label="${p.caption}, after. Open larger"><img src="${p.after.replace('full/','thumb/')}" alt="${p.caption} after cleaning" loading="lazy"><span class="lbl after">After</span></button>
     </div>
     <figcaption class="ba-cap">${p.caption}</figcaption>
   </figure>`).join("");
